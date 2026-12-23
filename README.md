@@ -2,7 +2,7 @@
 
 ## 1.6.1 previews
 
-Choose the platform you want to test. Back up your work first. These manual previews are separate from the automatic update channel.
+Choose the platform you want to test. Back up your work first. The [Linux preview channel](https://github.com/BDTON/pavona-releases/releases/tag/linux-preview-cp312-x86-64) now offers 1.6.1 to compatible installations. Windows and Android previews still use the manual downloads below.
 
 | Platform | Get the preview | Before you install |
 |---|---|---|
