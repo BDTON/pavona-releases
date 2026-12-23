@@ -12,6 +12,8 @@ Choose the platform you want to test. Back up your work first. The [Linux previe
 | Mac | Internal TestFlight | On macOS 14 or later, open TestFlight and look for **PAVONA AI 1.6.1 (10651)**. |
 | iPhone and iPad | Internal TestFlight | Invited internal testers on iOS or iPadOS 17 or later can open TestFlight and install **PAVONA AI 1.6.1 (50)**. This build is for device testing only. |
 
+**Ollama on Windows and Linux.** If the local model disconnects while answering, this preview can show an incomplete reply as finished. Reconnect and retry before relying on the answer.
+
 **Windows updater testing.** The [isolated update package](https://github.com/BDTON/pavona-releases/releases/tag/windows-preview-x86-64-v1.6.1-seq7) is for disposable profiles only. Leave the update URL on regular installations unchanged.
 
 Use the named application files above. GitHub’s generated source archives contain the download directory itself. Compare the file’s SHA-256 with the published value before installing. A matching checksum confirms the file contents. Keep system security and certificate settings unchanged.
